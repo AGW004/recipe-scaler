@@ -4,7 +4,9 @@ import { formatLine } from "./formatting.js";
 function render(servings) {
   const out = document.querySelector("#output");
   try {
-    out.textContent = recipe.map((item) => formatLine(item, servings)).join("\n");
+    out.textContent = recipe
+      .map((item) => formatLine(item, servings))
+      .join("\n");
     out.classList.remove("err");
   } catch (error) {
     out.textContent = error.message;

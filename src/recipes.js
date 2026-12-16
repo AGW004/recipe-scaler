@@ -3,7 +3,7 @@ const recipe = [
   { name: "sugar", amount: 0.75, unit: "cups" },
   { name: "butter", amount: 0.5, unit: "cups" },
   { name: "eggs", amount: 3, unit: "" },
-  { name: "vanilla extract", amount: 1, unit: "tsp" }
+  { name: "vanilla extract", amount: 1, unit: "tsp" },
 ];
 
 export default recipe;
