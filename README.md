@@ -29,8 +29,6 @@ Then open http://localhost:3000
 
 - Node.js and npm are required to run the development tools.
 
-
 ## Module Exports
 
 The calculation and formatting modules use named exports because they contain individual functions and constants that other modules can import as needed. The recipes module uses a default export because its main purpose is to provide one recipe array.
-
