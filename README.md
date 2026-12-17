@@ -25,3 +25,7 @@ Then open http://localhost:3000
 
 - `npm run lint` — check for likely bugs
 - `npm run format` — reformat all files with Prettier
+
+## Requirements
+
+- Node.js and npm are required to run the development tools.
