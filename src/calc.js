@@ -6,7 +6,7 @@ export function scaleAmount(amount, servings) {
   }
 
   if (!Number.isFinite(servings) || servings < 1) {
-    throw new Error("scaleAmount: servings must be at least 1");
+   throw new Error("Please enter a serving amount of at least 1.");
   }
 
   return (amount * servings) / BASE_SERVINGS;
