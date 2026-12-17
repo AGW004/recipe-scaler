@@ -1,4 +1,3 @@
-
 # Recipe Scaler
 
 Scales a recipe's ingredient amounts up or down from a base of 4 servings.
